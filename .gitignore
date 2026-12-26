@@ -1,0 +1,67 @@
+# ========================================
+# CampusSphere - Git Ignore Configuration
+# ========================================
+
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# Java crash reports
+hs_err_pid*
+replay_pid*
+
+# Application logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local Spring Boot configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Private keys and keystores
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse and Spring Tool Suite
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Local application uploads
+/uploads/
+
+# Local Docker persistent data
+/docker-data/
